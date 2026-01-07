@@ -1,0 +1,39 @@
+{
+  "messages": [
+    {
+      "id": "welcome-message-001",
+      "msg": "Bienvenue sur l'application PWA Offline-First !",
+      "date": "2026-01-07T15:39:52.406Z",
+      "createdAt": "2026-01-07T15:39:52.407Z",
+      "updatedAt": "2026-01-07T15:39:52.407Z"
+    },
+    {
+      "id": "instructions-message-002",
+      "msg": "Cette application fonctionne même sans connexion internet.",
+      "date": "2026-01-07T15:39:52.407Z",
+      "createdAt": "2026-01-07T15:39:52.407Z",
+      "updatedAt": "2026-01-07T15:39:52.407Z"
+    },
+    {
+      "id": "tips-message-003",
+      "msg": "Les données sont sauvegardées localement et synchronisées automatiquement quand la connexion revient.",
+      "date": "2026-01-07T15:39:52.407Z",
+      "createdAt": "2026-01-07T15:39:52.407Z",
+      "updatedAt": "2026-01-07T15:39:52.407Z"
+    }
+  ],
+  "pdfs": [
+    {
+      "id": "demo-pdf-001",
+      "name": "Guide-utilisation-PWA.pdf",
+      "size": 1048576,
+      "filename": "demo-guide.pdf",
+      "path": "/home/rochel/Documents/ESTI/2026/Offline_PWA/projets/projets/offline-pwa-app-backend/uploads/pdfs/demo-guide.pdf",
+      "url": "/api/uploads/demo-guide.pdf",
+      "timestamp": "2026-01-07T15:39:52.407Z",
+      "createdAt": "2026-01-07T15:39:52.407Z",
+      "updatedAt": "2026-01-07T15:39:52.407Z"
+    }
+  ],
+  "lastSync": "2026-01-07T15:39:52.407Z"
+}
